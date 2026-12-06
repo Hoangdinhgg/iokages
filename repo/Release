@@ -1,32 +1,40 @@
 Architectures: iphoneos-arm64 iphoneos-arm
-Codename: ios
+Codename: stable
 Components: main
-Date: Sun, 15 Mar 2026 04:13:59 +0000
-Description: Iokages repository for iOS
+Date: Sun, 06 Dec 2026 12:24:25 +0000
+Description: Iokages jailbreak rootless/rootful repo
 Label: Iokages Repo
 Origin: Iokages
 Suite: stable
 MD5Sum:
- b02a399c91817502668a0976215673af              390 Packages
- a4359417ca4759fe9481ccdffac1c8ca              314 Packages.gz
- ff5e817b3c5b852efa392bed0f4383de              202 Release
- b02a399c91817502668a0976215673af              390 dists/stable/main/binary-iphoneos-arm64/Packages
- a4359417ca4759fe9481ccdffac1c8ca              314 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ cf50c68da8806c0c25edd9a73e3fbf9f             1092 Packages
+ 85957b11acb1f910bfb35b99cff139b4              585 Packages.gz
+ 85d95e1cd0179607c103932d5304c3a8              218 Release
+ ff82be71ecd2cd00a97ed116c124769d              544 dists/stable/main/binary-iphoneos-arm/Packages
+ 111fe30155a18cf8733eff8f2b36e561              401 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 48f0dcf94b093f76f2277042d38593b5              548 dists/stable/main/binary-iphoneos-arm64/Packages
+ dd95d37b6b74291f2c140c4692f9572f              403 dists/stable/main/binary-iphoneos-arm64/Packages.gz
 SHA1:
- 456c7be31e0b72bc1e9a4c4007606e06fd04cdca              390 Packages
- 8246b6040f518c91a127f2cccb4444b9d4735992              314 Packages.gz
- 7e2d0bcfbc5278fe3ebd8b0103f8c6febe732356              202 Release
- 456c7be31e0b72bc1e9a4c4007606e06fd04cdca              390 dists/stable/main/binary-iphoneos-arm64/Packages
- 8246b6040f518c91a127f2cccb4444b9d4735992              314 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 0c7718a69085e8ad00842999806a898a104033af             1092 Packages
+ eda1dee3cef70c706151645060842961225cb9bc              585 Packages.gz
+ 70f3b272593b3ed789ee1aa690539396fa81e079              218 Release
+ 3dde100a84034fff2b842b76715c536bd3b7dd68              544 dists/stable/main/binary-iphoneos-arm/Packages
+ 8c3b0999b2e7212e6587b02d39e063704edb7639              401 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 962e6440824180eae7506eb6bf9a1b120faf88a7              548 dists/stable/main/binary-iphoneos-arm64/Packages
+ 41c356c87d67bbb171d6ed88363cd3c7a30385c0              403 dists/stable/main/binary-iphoneos-arm64/Packages.gz
 SHA256:
- cda3d204cc0a50d044e6492ec2dfdff7f82e3246606f99c542f185da424143b3              390 Packages
- 804ee30b3a844bc0294cf08c57d226383bd8850226cc762672d5d155568dd4f2              314 Packages.gz
- 802b49c575c90149ba7456cc383f60e58509a76b5c34245d8b0282515e9fdcee              202 Release
- cda3d204cc0a50d044e6492ec2dfdff7f82e3246606f99c542f185da424143b3              390 dists/stable/main/binary-iphoneos-arm64/Packages
- 804ee30b3a844bc0294cf08c57d226383bd8850226cc762672d5d155568dd4f2              314 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 9d49133a59e41e96beb48a43b91e1d5ae05f6ae8ee3773aaccc3f6483b71eb72             1092 Packages
+ b9c61af78c98e736d458d1c5b85d05d402c873e97e8f4e30f77f4c083d3b2466              585 Packages.gz
+ 747bd89519813c18db3eb1db083af4b6c0f847244c174ad6d415936878dc7de9              218 Release
+ 5b0d626e43280b0860600a8ada0b12dc94ab00907ee4847fb5d84eed87ae4626              544 dists/stable/main/binary-iphoneos-arm/Packages
+ 1d688bf50301a78ce4e0980b418c4778977649ee28c3cb387a8ad8316bee4a47              401 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 4065f9da7376bfe84b4ac8a243f239466918f2bddd190a010d9783dd0fb29026              548 dists/stable/main/binary-iphoneos-arm64/Packages
+ a57d5536d7705bd4cf8026d3d6044ff2476fc7a579b43875b3e445bf25d58bd2              403 dists/stable/main/binary-iphoneos-arm64/Packages.gz
 SHA512:
- d14ae45aab544ff84b0cad2502410a5fed278458ffebf4cf1c85051176f3f18a05ad65c5c290f5b0e8aaf7fe03a3f6e576948e4d1b3829e0139147a966e3a487              390 Packages
- e23545f544454bb329c9ede72b1765ef66cebec72439168721c7bb585ab4870fc693799b39c4e12a91b6ee85e785cd34559176a98ac6054a7595c54b20e0a2ef              314 Packages.gz
- 73f738af22fa30ec095bc3b53890b1e584a045346b47cc4bb0a708e854f17a9bccafe7197b177ba5abdd178f9a7b895447ecd1f0bdd1928aaf0094755ec92272              202 Release
- d14ae45aab544ff84b0cad2502410a5fed278458ffebf4cf1c85051176f3f18a05ad65c5c290f5b0e8aaf7fe03a3f6e576948e4d1b3829e0139147a966e3a487              390 dists/stable/main/binary-iphoneos-arm64/Packages
- e23545f544454bb329c9ede72b1765ef66cebec72439168721c7bb585ab4870fc693799b39c4e12a91b6ee85e785cd34559176a98ac6054a7595c54b20e0a2ef              314 dists/stable/main/binary-iphoneos-arm64/Packages.gz
+ 382d421bbeb715581c65e7eab7ec1f6ec28a0a9418b79972d6861a2c6255c3a634834741ddc181aa665302b7644ef426de4107515c5d6486772a56ebe738bdc0             1092 Packages
+ 2ce69d3116c7e45b771596c75da881053a6c68442bdff4d3204df74b36ea4d4c0fcb5b4e7d4f96938548a7774b8ea6444f0ffe11e87861d4709bc180f94b7cd8              585 Packages.gz
+ 0546e0091700277d96901a1571a59148b1c17b790ab9c9345f2a494de721dfbd42a84e3ce01ad03ac302a34580e31578a772516a487aabecf3a8d0713ea7bdaa              218 Release
+ c4f960e7eb0241cff02e31d7dfee781dd5dab68d43346358ad6a692783969350059226c9d309e46fa9db76deac7f92e38a9940228596bae7f7b3a41ca735f8dd              544 dists/stable/main/binary-iphoneos-arm/Packages
+ 391bad03c9194d58225bbfbc3ecc5611417b4c0acff562a43a7483ee6b340cd23fc106be0aa6ee878e8c517564bed1bee748edd51807e8724e8054f6e75d7d5c              401 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 0e01b6137a3ea9385f78edd8f831f06d36d05646762ab86f85e4cc4e02e9e135c9e8f8949fdad90959e766f001c894c0d0397c9630f93ed69af2bdb9e8273587              548 dists/stable/main/binary-iphoneos-arm64/Packages
+ 135d4cb496ff3de78daf4a57a4830959f3f9f2fbfa9c48c7893a4ecdee65f187295399e386e3f3f8d2784d5fa16943016bcf208ee278583add08eb7ad6a2929d              403 dists/stable/main/binary-iphoneos-arm64/Packages.gz

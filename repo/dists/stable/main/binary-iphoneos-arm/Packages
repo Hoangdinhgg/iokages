@@ -3,7 +3,7 @@ Architecture: iphoneos-arm
 Version: 0.12.5
 Section: Troll
 Maintainer: Hoangdinhgg
-Filename: /User/iokages/repo/pool/main/iphoneos-arm/la.deb
+Filename: /repo/pool/main/iphoneos-arm/la.deb
 Size: 796
 MD5sum: 160d6749d284e9fba7b1b69e5a50a95d
 SHA1: da480a72423dc91accdd318759884a57782296aa
