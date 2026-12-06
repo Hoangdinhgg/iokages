@@ -1,14 +1,15 @@
 Package: com.hoangdinhgg.la
-Version: 0.12.5
 Architecture: iphoneos-arm64
+Version: 0.12.5
+Section: Troll
 Maintainer: Hoangdinhgg
-Filename: pool/main/la.deb
+Filename: /User/iokages/repo/pool/main/iphoneos-arm64/la.deb
 Size: 836
 MD5sum: 61de7ca35e95e98b7d2e1390068735b8
 SHA1: 28153a33e72340575b0263854db8b1371988d423
 SHA256: 3a1c410f25c302a09cb045ad5d0f91fe66a15c2edc7369995eba0bab7b73d4cf
-Section: Troll
+SHA512: e4be75e6a237b83ee4412a56bd76c3e01a17f79d40dda2a428161356de6aec9c189b91a6ca44bfd9ac37379a46913062cb45b4526bb75c4e2d495e388fb031a6
 Description: a troll packages if you type "la" =)
-Author: Hoangdinhgg
 Name: la
+Author: Hoangdinhgg
 
