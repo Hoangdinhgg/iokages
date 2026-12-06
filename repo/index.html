@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iokages</title>
+<link rel="icon" href="https://raw.githubusercontent.com/Hoangdinhgg/iokages/HEAD/repo/CydiaIcon.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #2f2f34 0%, #232327 55%, #1c1c1f 100%);
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Background decoration */
+  .bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .bg::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,.13) 1.2px, transparent 1.4px);
+    background-size: 24px 24px;
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
+    mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
+    animation: grid 30s linear infinite;
+  }
+  .ring, .disc { position: absolute; border-radius: 50%; }
+  .ring { border: 1px solid rgba(255,255,255,.1); }
+  .disc { background: rgba(255,255,255,.04); }
+  .r1 { width: 380px; height: 380px; top: -120px; left: -120px; animation: drift 22s ease-in-out infinite alternate; }
+  .r2 { width: 260px; height: 260px; bottom: -70px; right: -60px; animation: drift 18s ease-in-out infinite alternate-reverse; }
+  .r3 { width: 520px; height: 520px; bottom: -260px; left: 8%; border-style: dashed; animation: spin 80s linear infinite; }
+  .d1 { width: 180px; height: 180px; top: 14%; right: 8%; animation: drift 16s ease-in-out infinite alternate; }
+  .d2 { width: 90px; height: 90px; bottom: 18%; left: 10%; animation: drift 12s ease-in-out infinite alternate-reverse; }
+
+  @keyframes grid  { to { background-position: 24px 24px; } }
+  @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(34px, 26px); } }
+  @keyframes spin  { to { transform: rotate(360deg); } }
+
+  /* Panel */
+  main {
+    position: relative; z-index: 1;
+    width: 100%; max-width: 420px;
+    background: rgba(48,48,53,.78);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 24px;
+    padding: 28px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    animation: rise .7s cubic-bezier(.2,.8,.2,1) both;
+  }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 15px; display: block; animation: float 4s ease-in-out infinite; }
+  h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 0; }
+  .sub { margin: 0 0 24px; color: #a9a9b2; font-size: 14px; line-height: 1.4; }
+  hr { border: 0; height: 1px; background: rgba(255,255,255,.12); margin: 0 0 22px; }
+
+  @keyframes rise  { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+  /* Buttons */
+  .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  button {
+    position: relative; overflow: hidden;
+    font: inherit; font-size: 15px; font-weight: 500;
+    color: #fff;
+    background: #3b3b41;
+    border: 1px solid rgba(255,255,255,.28);
+    border-radius: 16px;
+    padding: 14px 12px;
+    display: flex; align-items: center; gap: 10px;
+    text-align: left;
+    cursor: pointer;
+    animation: rise .6s cubic-bezier(.2,.8,.2,1) both;
+    animation-delay: calc(.25s + var(--i) * .09s);
+    transition: transform .2s ease, background .2s ease, border-color .2s ease;
+  }
+  button::after {
+    content: "";
+    position: absolute; top: 0; bottom: 0; left: -60%;
+    width: 40%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.16), transparent);
+    transform: skewX(-20deg);
+    transition: left .6s ease;
+  }
+  button img { width: 32px; height: 32px; border-radius: 8px; flex: none; display: block; transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
+  button:hover { transform: translateY(-4px); background: #47474e; border-color: #fff; }
+  button:hover::after { left: 120%; }
+  button:hover img { transform: scale(1.15) rotate(-6deg); }
+  button:active { transform: translateY(0) scale(.95); background: #fff; color: #000; transition-duration: .08s; }
+  button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  @media (max-width: 380px) {
+    main { padding: 22px; }
+    button { font-size: 14px; padding: 12px 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="ring r1"></div>
+  <div class="ring r2"></div>
+  <div class="ring r3"></div>
+  <div class="disc d1"></div>
+  <div class="disc d2"></div>
+</div>
+
+<main>
+  <header>
+    <img src="https://raw.githubusercontent.com/Hoangdinhgg/iokages/HEAD/repo/CydiaIcon.png" alt="Iokages icon">
+    <h1>Iokages</h1>
+  </header>
+  <p class="sub">Add this repo to your package manager.</p>
+  <hr>
+  <div class="buttons">
+    <button data-app="sileo" style="--i:0">
+      <img src="https://getsileo.app/img/icon.png" alt="">
+      <span>Add to Sileo</span>
+    </button>
+    <button data-app="cydia" style="--i:1">
+      <img src="https://cydia.saurik.com/icon@2x/cydia7.png" alt="">
+      <span>Add to Cydia</span>
+    </button>
+    <button data-app="zebra" style="--i:2">
+      <img src="https://getzbra.com/assets/zeeb.svg" alt="">
+      <span>Add to Zebra</span>
+    </button>
+    <button data-app="installer" style="--i:3">
+      <img src="https://en.wikipedia.org/wiki/File:InstallerLogoLarge.png" alt="">
+      <span>Add to Installer</span>
+    </button>
+  </div>
+</main>
+
+<script>
+  var REPO_URL = "https://hoangdinhgg.github.io/iokages/repo";
+
+  if (REPO_URL.slice(-1) !== "/") REPO_URL += "/";
+
+  var schemes = {
+    sileo:     function (u) { return "sileo://source/" + u; },
+    cydia:     function (u) { return "cydia://url/https://cydia.saurik.com/api/share#?source=" + u; },
+    zebra:     function (u) { return "zbra://sources/add/" + u; },
+    installer: function (u) { return "installer://add/repo=" + u; }
+  };
+
+  document.querySelectorAll("button[data-app]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      location.href = schemes[btn.dataset.app](REPO_URL);
+    });
+  });
+</script>
+</body>
+</html>
