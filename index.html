@@ -48,7 +48,7 @@
   /* Panel */
   main {
     position: relative; z-index: 1;
-    width: 100%; max-width: 420px;
+    width: 100%; max-width: 440px;
     background: rgba(48,48,53,.78);
     border: 1px solid rgba(255,255,255,.14);
     border-radius: 24px;
@@ -56,15 +56,42 @@
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
     animation: rise .7s cubic-bezier(.2,.8,.2,1) both;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
-  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  header { display: flex; align-items: center; gap: 16px; }
   header img { width: 64px; height: 64px; border-radius: 15px; display: block; animation: float 4s ease-in-out infinite; }
   h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 0; }
-  .sub { margin: 0 0 24px; color: #a9a9b2; font-size: 14px; line-height: 1.4; }
-  hr { border: 0; height: 1px; background: rgba(255,255,255,.12); margin: 0 0 22px; }
+  .sub { margin: 0; color: #a9a9b2; font-size: 14px; line-height: 1.4; }
+  hr { border: 0; height: 1px; background: rgba(255,255,255,.12); margin: 0; }
 
   @keyframes rise  { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
   @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+  /* Cards */
+  .card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #d1d1d6;
+  }
+  .card h2 {
+    font-size: 16px;
+    margin: 0 0 8px;
+    color: #fff;
+    font-weight: 600;
+  }
+  .card p { margin: 0 0 8px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card a { color: #66b2ff; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .owner-details { display: grid; grid-template-columns: 80px 1fr; gap: 4px 8px; margin: 0; padding: 0; list-style: none; }
+  .owner-details li { display: contents; }
+  .owner-details span:first-child { color: #8e8e93; font-weight: 500; }
 
   /* Buttons */
   .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -121,8 +148,9 @@
     <img src="https://raw.githubusercontent.com/Hoangdinhgg/iokages/HEAD/repo/CydiaIcon.png" alt="Iokages icon">
     <h1>Iokages</h1>
   </header>
-  <p class="sub">Add this repo to your package manager.</p>
-  <hr>
+  
+  <p class="sub">A rootless/rootful Jailbreak repo by me.</p>
+  
   <div class="buttons">
     <button data-app="sileo" style="--i:0">
       <img src="https://getsileo.app/img/icon.png" alt="">
@@ -136,10 +164,35 @@
       <img src="https://getzbra.com/assets/zeeb.svg" alt="">
       <span>Add to Zebra</span>
     </button>
-    <button data-app="installer" style="--i:3">
-      <img src="https://en.wikipedia.org/wiki/File:InstallerLogoLarge.png" alt="">
-      <span>Add to Installer</span>
+    <button data-app="saily" style="--i:3">
+      <img src="https://saily.app/assets/icon.png" alt="">
+      <span>Add to Saily</span>
     </button>
+  </div>
+
+  <hr>
+
+  <div class="card">
+    <h2>Welcome to Iokages</h2>
+    <p>Iokages is a personal jailbreak repository created to host my own tweaks and tools. It currently supports both rootful and rootless jailbreaks.</p>
+    <p>Feel free to explore and use the packages provided here. More will be added over time!</p>
+  </div>
+
+  <div class="card">
+    <h2>About the Owner</h2>
+    <ul class="owner-details">
+      <li><span>Age:</span><span>11 years old</span></li>
+      <li><span>DOB:</span><span>May 12, 2015</span></li>
+      <li><span>Gender:</span><span>Male</span></li>
+      <li><span>Location:</span><span>Quy Nhơn, Gia Lai, Vietnam</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Request a Package</h2>
+    <p>Have an idea for a package or want to contribute? You can submit a request by:</p>
+    <p>• Opening a Pull Request (PR) on the <a href="https://github.com/Hoangdinhgg/iokages" target="_blank">GitHub repository</a>.</p>
+    <p>• Sending an email to <a href="mailto:ledinhhoang1252015@gmail.com">ledinhhoang1252015@gmail.com</a>.</p>
   </div>
 </main>
 
@@ -149,10 +202,10 @@
   if (REPO_URL.slice(-1) !== "/") REPO_URL += "/";
 
   var schemes = {
-    sileo:     function (u) { return "sileo://source/" + u; },
-    cydia:     function (u) { return "cydia://url/https://cydia.saurik.com/api/share#?source=" + u; },
-    zebra:     function (u) { return "zbra://sources/add/" + u; },
-    installer: function (u) { return "installer://add/repo=" + u; }
+    sileo: function (u) { return "sileo://source/" + u; },
+    cydia: function (u) { return "cydia://url/https://cydia.saurik.com/api/share#?source=" + u; },
+    zebra: function (u) { return "zbra://sources/add/" + u; },
+    saily: function (u) { return "saily://add/" + u; }
   };
 
   document.querySelectorAll("button[data-app]").forEach(function (btn) {
