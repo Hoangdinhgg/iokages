@@ -1,29 +1,29 @@
 Package: com.hoangdinhgg.la
-Architecture: iphoneos-arm64
-Version: 0.12.5
-Section: Troll
-Maintainer: Hoangdinhgg
-Filename: ./repo/pool/main/iphoneos-arm64/la.deb
-Size: 836
-MD5sum: 61de7ca35e95e98b7d2e1390068735b8
-SHA1: 28153a33e72340575b0263854db8b1371988d423
-SHA256: 3a1c410f25c302a09cb045ad5d0f91fe66a15c2edc7369995eba0bab7b73d4cf
-SHA512: e4be75e6a237b83ee4412a56bd76c3e01a17f79d40dda2a428161356de6aec9c189b91a6ca44bfd9ac37379a46913062cb45b4526bb75c4e2d495e388fb031a6
-Description: a troll packages if you type "la" =)
-Name: la
-Author: Hoangdinhgg
-
-Package: com.hoangdinhgg.la
 Architecture: iphoneos-arm
 Version: 0.12.5
 Section: Troll
 Maintainer: Hoangdinhgg
-Filename: ./repo/pool/main/iphoneos-arm/la.deb
+Filename: pool/main/iphoneos-arm/la.deb
 Size: 796
 MD5sum: 160d6749d284e9fba7b1b69e5a50a95d
 SHA1: da480a72423dc91accdd318759884a57782296aa
 SHA256: d1daf4f970a64a0bd8fd6e8338a6f08200492b1f194f31965a81c6a5f1e222f4
 SHA512: a10d8e4173ff9c2dc53770ae5ad3d202638088842eef038c6d710b2db9c1d1e1d2cca4ed565d214ce0dff31b865dad224a586ed76eea5af594dda74279eaf325
+Description: a troll packages if you type "la" =)
+Name: la
+Author: Hoangdinhgg
+
+Package: com.hoangdinhgg.la
+Architecture: iphoneos-arm64
+Version: 0.12.5
+Section: Troll
+Maintainer: Hoangdinhgg
+Filename: pool/main/iphoneos-arm64/la.deb
+Size: 836
+MD5sum: 61de7ca35e95e98b7d2e1390068735b8
+SHA1: 28153a33e72340575b0263854db8b1371988d423
+SHA256: 3a1c410f25c302a09cb045ad5d0f91fe66a15c2edc7369995eba0bab7b73d4cf
+SHA512: e4be75e6a237b83ee4412a56bd76c3e01a17f79d40dda2a428161356de6aec9c189b91a6ca44bfd9ac37379a46913062cb45b4526bb75c4e2d495e388fb031a6
 Description: a troll packages if you type "la" =)
 Name: la
 Author: Hoangdinhgg
