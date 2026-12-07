@@ -3,7 +3,7 @@ Architecture: iphoneos-arm64
 Version: 0.12.5
 Section: Troll
 Maintainer: Hoangdinhgg
-Filename: pool/main/iphoneos-arm64/la.deb
+Filename: ../../../../pool/main/iphoneos-arm64/la.deb
 Size: 836
 MD5sum: 61de7ca35e95e98b7d2e1390068735b8
 SHA1: 28153a33e72340575b0263854db8b1371988d423
