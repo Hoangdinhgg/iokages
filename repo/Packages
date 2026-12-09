@@ -5,11 +5,11 @@ Section: Development
 Maintainer: Hoangdinhgg
 Depends: bash, clang, ccache, ldid, jtool2
 Filename: pool/main/iphoneos-arm/clang-utils.deb
-Size: 3968
-MD5sum: 84b2971bd758c1a41f6f031f63c1bd8b
-SHA1: 27b16dcdedc5cf4835bfd1ced549cd31bac97064
-SHA256: 07dc20c58efd1a1fb4a8e931b7d54db939814eb424337ba5c972610f615ed2c6
-SHA512: 69900a5224a3909c80f7e592a202daf942774942ceb9e36d358d9ce30169c9d18b10da7316ef5b75249404387236cdc8dad8bda1db4202264f6030be7dc49de0
+Size: 3960
+MD5sum: 2064b4a99ff25d2cc4c177d4eaddf74f
+SHA1: 7db47f21f0c9b979db485847dc2d7e5c430a72c9
+SHA256: 8572635f9248cdf51cc3be215de6934b166aa58e20201dd96c6da2456f524a89
+SHA512: a28dd9bc0b55d0097c31e76ae5c1b225097f8102b8181aa1d543ae8a063cfc53e109a65f183bbdf3a1897757074e5c639f947c89ea69804e76477ffd71a714e3
 Homepage: https://hoangdinhgg.github.io/iokages
 Description: Clang useful utilities
 Name: clang-utils
@@ -37,11 +37,11 @@ Section: Development
 Maintainer: Hoangdinhgg
 Depends: bash, clang, ccache, ldid, jtool2
 Filename: pool/main/iphoneos-arm64/clang-utils.deb
-Size: 3992
-MD5sum: 58da2017eb04e0ec2646e5f97aa9479d
-SHA1: 4b3284b173e07efd4a7d3839962317ea673ed651
-SHA256: 1c186164438d5f7e4a0a66c4f9d0f454296d72f44e7d792ce5367f31b55e69a8
-SHA512: 8226515986d3b77cdb64dcbcd7961394e728a3eebf13585fa27339d0018e18e489fa0e0b60bfd336df0bc64e663cfc2153a16e55a7199b34ee13e81dba130e22
+Size: 3988
+MD5sum: 16c359ab39d5751a04fe2156627e542a
+SHA1: 57652538f42b1a0ea7e53dbee5412b4fda8fca25
+SHA256: 38f04e5baff5233de1121539243602772d535bbb7a3ae26a6000378ad6cbe58b
+SHA512: 5efa88555aa75a64febbcfc82321f6761c08eb7175711d951103995e4f9e31f9aec28eb6f28159d86691003e35265ffe9e6f7a11cffedcb2c7bfcbceff0bf104
 Homepage: https://hoangdinhgg.github.io/iokages
 Description: Clang useful utilities
 Name: clang-utils
