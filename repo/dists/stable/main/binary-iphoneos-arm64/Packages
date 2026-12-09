@@ -1,3 +1,20 @@
+Package: com.hoangdinhgg.clang-utils
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Development
+Maintainer: Hoangdinhgg
+Depends: bash, clang, ccache, ldid, jtool2
+Filename: ../../../../pool/main/iphoneos-arm64/clang-utils.deb
+Size: 4008
+MD5sum: 363ab88a2629c38255aa525812326456
+SHA1: 194bf7b4b5274485e53de89bdbcf0f0bbaf4531a
+SHA256: c1a2eae09afedb1b73759586542cddb5cd141761bbc80c5edc0aac1b827b36bb
+SHA512: fa41498daf8c71ffcb637885fde5818f40cdb24125c6ec39ee3fe8e022b282b1bab1c4755de906c5a71da72b86e58b7c65be3f1065ee727a09e8e1074cd21285
+Homepage: https://hoangdinhgg.github.io/iokages
+Description: Clang useful utilities
+Name: clang-utils
+Author: Hoangdinhgg
+
 Package: com.hoangdinhgg.la
 Architecture: iphoneos-arm64
 Version: 0.12.5
