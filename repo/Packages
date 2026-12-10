@@ -15,6 +15,25 @@ Description: Clang useful utilities
 Name: clang-utils
 Author: Hoangdinhgg
 
+Package: com.sparklechan.swifty
+Architecture: iphoneos-arm
+Version: 2.0
+Section: Ported
+Maintainer: FCCT
+Depends: swift, clang-14, ldid, git
+Conflicts: com.sparklechan.sparkkit
+Filename: pool/main/iphoneos-arm/fcm.deb
+Size: 3068052
+MD5sum: 5b14d7ec059a555e7faf3cab4a0fc931
+SHA1: def1b5214a04df0e6bee8a1bde53a01332c5295f
+SHA256: aca807bb8b00a6c5e261e8d266423b4d8a70e95ddfc583efcb16dfda9cd4c2c5
+SHA512: c7907ed3ac11f2e87e135b879c8b685bb2ab1d049216a267d424a3e226d56b4bce1bce7069855a7a524b431ef5b382091f24931e6dce8749b47545c3f00fc779
+Description: Full fledged Xcode-like IDE for iOS. Port to Rootful by Hoangdinhgg.
+Tag: role::hacker
+Name: FridaCodeManager Rootful
+Author: FCCT
+Icon: https://img.chariz.cloud/icon/fridacodemanager/icon@3x.png
+
 Package: com.hoangdinhgg.la
 Architecture: iphoneos-arm
 Version: 0.12.5
