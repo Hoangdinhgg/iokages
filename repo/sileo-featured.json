@@ -14,6 +14,12 @@
 			"title": "clang-utils",
 			"package": "com.hoangdinhgg.clang-utils",
 			"hideShadow": false
+		},
+		{
+			"url": "https://cdn.chariz.cloud/sileo-banner/fridacodemanga.jpg",
+			"title": "FridaCodeManager (Rootful)",
+			"package": "com.sparklechan.swifty",
+			"hideShadow": false
 		}
 	]
 }
